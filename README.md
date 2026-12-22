@@ -1,1 +1,1 @@
-# ai-biomolecules-journey
+# AI_ML-Biomolecule-Journey
